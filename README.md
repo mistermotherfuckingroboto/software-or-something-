@@ -2,7 +2,7 @@
 
 A multiplayer chess variant with AI practice opponents, built with plain HTML and an IRC-based backend.
 
-**Code:** Sentinel  
+**Code:** Nellie Roberts  
 **Producer:** mistermotherfuckingroboto  
 **Artwork:** Community artists
 
